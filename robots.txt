@@ -1,5 +1,6 @@
 User-agent: *
 Allow: /
 Disallow: /privacy.html
+Disallow: /hayt/privacy.html
 
 Sitemap: https://sitvio.com/sitemap.xml
