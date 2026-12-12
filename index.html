@@ -1,23 +1,8 @@
 <!doctype html>
-<!-- Sitvio Version 8 — 2026-12-02: studio update (outcome-first copy, local SEO + JSON-LD, contrast/spacing/motion fixes, media audit + compressed images, Fiverr link, privacy analytics disclosure) -->
+<!-- Sitvio Version 9 — 2026-12-11 (prepared, NOT deployed): legal checklist fixes — cookie-consent banner gating GA/Clarity, consent checkbox + Privacy link at the contact form, Terms link in footer (terms.html prepared). Deploy only on the owner's word, replacing index.html. -->
 <html lang="en">
 <head>
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-GH97HNWM0C"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-GH97HNWM0C');
-</script>
-<script type="text/javascript">
-    (function(c,l,a,r,i,t,y){
-        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
-        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
-        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
-    })(window, document, "clarity", "script", "zep40b1nwe");
-</script>
+<!-- Analytics (Google Analytics + Microsoft Clarity) loads ONLY after the visitor accepts cookies in the consent banner at the end of <body>. -->
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <meta name="color-scheme" content="light" />
@@ -270,9 +255,9 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline:3px solid
       <details><summary>Who owns the finished website?</summary><p>You do. The domain, hosting account and source files belong to you, so you are free to keep working with Sitvio or move the site later.</p></details>
       <details><summary>Do you work outside Glendale?</summary><p>Yes. Service is available across the Los Angeles area and can also be delivered remotely when an in-person meeting is not needed.</p></details>
     </div></div></section>
-    <section class="contact" id="contact"><div class="wrap contact-grid"><div><p class="kicker">READY WHEN YOU ARE</p><h2>Tell Sitvio what your business needs next.</h2><p>Email or use the form with your business type, current website, and goal. You’ll get a direct recommendation for winning more calls and quote requests — and a clear price, before any work starts.</p><p class="founder-line">Sitvio is run by Davit Zakaryan, a web developer in Glendale, CA.</p></div><div class="contact-actions"><a class="button alt" href="mailto:davit@sitvio.com">davit@sitvio.com</a></div><form class="contact-form" action="https://formsubmit.co/davit@sitvio.com" method="POST"><input type="hidden" name="_subject" value="New message from sitvio.com"><input type="hidden" name="_template" value="table"><input type="hidden" name="_captcha" value="true"><label>Name<input type="text" name="name" required autocomplete="name" placeholder="Your name"></label><label>Email<input type="email" name="email" required autocomplete="email" placeholder="you@example.com"></label><label class="full">Message<textarea name="message" rows="5" required placeholder="Business type, current website, and your goal"></textarea></label><button class="button accent" type="submit">Send</button></form></div></section>
+    <section class="contact" id="contact"><div class="wrap contact-grid"><div><p class="kicker">READY WHEN YOU ARE</p><h2>Tell Sitvio what your business needs next.</h2><p>Email or use the form with your business type, current website, and goal. You’ll get a direct recommendation for winning more calls and quote requests — and a clear price, before any work starts.</p><p class="founder-line">Sitvio is run by Davit Zakaryan, a web developer in Glendale, CA.</p></div><div class="contact-actions"><a class="button alt" href="mailto:davit@sitvio.com">davit@sitvio.com</a></div><form class="contact-form" action="https://formsubmit.co/davit@sitvio.com" method="POST"><input type="hidden" name="_subject" value="New message from sitvio.com"><input type="hidden" name="_template" value="table"><input type="hidden" name="_captcha" value="true"><label>Name<input type="text" name="name" required autocomplete="name" placeholder="Your name"></label><label>Email<input type="email" name="email" required autocomplete="email" placeholder="you@example.com"></label><label class="full">Message<textarea name="message" rows="5" required placeholder="Business type, current website, and your goal"></textarea></label><label class="consent-check" style="display:flex;gap:10px;align-items:flex-start;font-size:.85rem;line-height:1.45"><input type="checkbox" name="privacy_consent" required style="margin-top:3px"><span>I agree that Sitvio may process my name, email and message to reply to my enquiry, as described in the <a href="privacy.html">Privacy Policy</a>.</span></label><button class="button accent" type="submit">Send</button></form></div></section>
   </main>
-  <footer><div class="wrap footer-grid"><a class="wordmark" href="#top">sitvi<span class="o-mark" aria-hidden="true"></span><span class="dot-mark">.</span></a><span>© 2026 Sitvio</span><span><a href="mailto:davit@sitvio.com">davit@sitvio.com</a></span><span><a href="https://www.instagram.com/davit.zakaryan_/" target="_blank" rel="noopener noreferrer">Instagram · @davit.zakaryan_</a></span><span><a href="https://www.fiverr.com/jardix/create-a-landing-page-or-business-website-that-brings-you-customers" target="_blank" rel="noopener noreferrer">Also on Fiverr</a></span><span><a href="privacy.html">Privacy</a></span><span class="footer-meta">Glendale, CA · Images via Unsplash · Paving photo: Sammya Nig Ltd / Wikimedia Commons, CC BY-SA 4.0</span></div></footer>
+  <footer><div class="wrap footer-grid"><a class="wordmark" href="#top">sitvi<span class="o-mark" aria-hidden="true"></span><span class="dot-mark">.</span></a><span>© 2026 Sitvio</span><span><a href="mailto:davit@sitvio.com">davit@sitvio.com</a></span><span><a href="https://www.instagram.com/davit.zakaryan_/" target="_blank" rel="noopener noreferrer">Instagram · @davit.zakaryan_</a></span><span><a href="https://www.fiverr.com/jardix/create-a-landing-page-or-business-website-that-brings-you-customers" target="_blank" rel="noopener noreferrer">Also on Fiverr</a></span><span><a href="privacy.html">Privacy</a></span><span><a href="terms.html">Terms</a></span><span class="footer-meta">Glendale, CA · Images via Unsplash · Paving photo: Sammya Nig Ltd / Wikimedia Commons, CC BY-SA 4.0</span></div></footer>
   <script>
     (function(){
       document.querySelectorAll('.choices').forEach(function(group){group.addEventListener('click',function(event){var button=event.target.closest('.choice');if(!button)return;if(group.dataset.mode==='single'){group.querySelectorAll('.choice').forEach(function(item){item.classList.remove('active')});button.classList.add('active')}else{button.classList.toggle('active')}updateQuote()})});
@@ -293,5 +278,44 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline:3px solid
       updateQuote()
     }());
   </script>
+
+<!-- Cookie consent banner (Version 9, 2026-12-11): analytics stays OFF until the visitor accepts. -->
+<div id="cookie-banner" hidden style="position:fixed;left:16px;right:16px;bottom:16px;z-index:999;max-width:640px;margin:0 auto;background:#0D0E12;color:#F7F7F4;border:1px solid #23252D;border-radius:14px;padding:18px 20px;font-size:.9rem;line-height:1.5;box-shadow:0 12px 40px rgba(0,0,0,.35)">
+  <p style="margin:0 0 12px">We use cookies for analytics (Google Analytics and Microsoft Clarity) only if you accept. The site works fully without them. Details: <a href="privacy.html" style="color:#C6F24E">Privacy Policy</a>.</p>
+  <button id="cookie-accept" type="button" style="background:#C6F24E;color:#0D0E12;border:0;border-radius:8px;padding:9px 18px;font-weight:600;cursor:pointer;margin-right:8px">Accept</button>
+  <button id="cookie-decline" type="button" style="background:transparent;color:#F7F7F4;border:1px solid #5A5C60;border-radius:8px;padding:9px 18px;font-weight:600;cursor:pointer">Decline</button>
+</div>
+<script>
+(function(){
+  var KEY='sitvio-cookie-consent';
+  function loadAnalytics(){
+    if(window.__sitvioAnalytics) return; window.__sitvioAnalytics=true;
+    var s=document.createElement('script'); s.async=true;
+    s.src='https://www.googletagmanager.com/gtag/js?id=G-GH97HNWM0C';
+    document.head.appendChild(s);
+    window.dataLayer=window.dataLayer||[];
+    function gtag(){dataLayer.push(arguments);}
+    window.gtag=gtag; gtag('js', new Date()); gtag('config','G-GH97HNWM0C');
+    (function(c,l,a,r,i,t,y){ c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+      t=l.createElement(r); t.async=1; t.src='https://www.clarity.ms/tag/'+i;
+      y=l.getElementsByTagName(r)[0]; y.parentNode.insertBefore(t,y);
+    })(window, document, 'clarity', 'script', 'zep40b1nwe');
+  }
+  var choice=null;
+  try{ choice=localStorage.getItem(KEY); }catch(e){}
+  if(choice==='accepted'){ loadAnalytics(); return; }
+  if(choice==='declined'){ return; }
+  var b=document.getElementById('cookie-banner'); if(!b) return;
+  b.hidden=false;
+  document.getElementById('cookie-accept').addEventListener('click', function(){
+    try{ localStorage.setItem(KEY,'accepted'); }catch(e){}
+    b.hidden=true; loadAnalytics();
+  });
+  document.getElementById('cookie-decline').addEventListener('click', function(){
+    try{ localStorage.setItem(KEY,'declined'); }catch(e){}
+    b.hidden=true;
+  });
+})();
+</script>
 </body>
 </html>

@@ -1,22 +1,47 @@
 <!DOCTYPE html>
 <html lang="hy">
 <head>
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-GH97HNWM0C"></script>
+<!-- Analytics (GA + Clarity) loads ONLY after cookie consent — see banner before 
+<!-- Cookie consent (2026-12-11): analytics loads ONLY after the visitor accepts. -->
+<div id="cookie-banner" hidden style="position:fixed;left:16px;right:16px;bottom:16px;z-index:999;max-width:640px;margin:0 auto;background:#0D0E12;color:#F7F7F4;border:1px solid #23252D;border-radius:14px;padding:18px 20px;font-size:.92rem;line-height:1.55;box-shadow:0 12px 40px rgba(0,0,0,.35)">
+  <p style="margin:0 0 6px">Մենք օգտագործում ենք cookie-ներ վերլուծության համար (Google Analytics, Microsoft Clarity) միայն ձեր համաձայնությամբ։ Մանրամասները՝ <a href="privacy.html" style="color:#C6F24E">գաղտնիության քաղաքականության մեջ</a>։</p>
+  <p style="margin:0 0 12px;opacity:.8">Мы используем cookie для аналитики (Google Analytics и Microsoft Clarity) только с вашего согласия. Подробнее — в <a href="privacy.html" style="color:#C6F24E">политике конфиденциальности</a>.</p>
+  <button id="cookie-accept" type="button" style="background:#C6F24E;color:#0D0E12;border:0;border-radius:8px;padding:9px 18px;font-weight:600;cursor:pointer;margin-right:8px">Համաձայն եմ / Принимаю</button>
+  <button id="cookie-decline" type="button" style="background:transparent;color:#F7F7F4;border:1px solid #5A5C60;border-radius:8px;padding:9px 18px;font-weight:600;cursor:pointer">Մերժել / Отклонить</button>
+</div>
 <script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-GH97HNWM0C');
+(function(){
+  var KEY='sitvio-cookie-consent';
+  function loadAnalytics(){
+    if(window.__sitvioAnalytics) return; window.__sitvioAnalytics=true;
+    var s=document.createElement('script'); s.async=true;
+    s.src='https://www.googletagmanager.com/gtag/js?id=G-GH97HNWM0C';
+    document.head.appendChild(s);
+    window.dataLayer=window.dataLayer||[];
+    function gtag(){dataLayer.push(arguments);}
+    window.gtag=gtag; gtag('js', new Date()); gtag('config','G-GH97HNWM0C');
+    (function(c,l,a,r,i,t,y){ c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+      t=l.createElement(r); t.async=1; t.src='https://www.clarity.ms/tag/'+i;
+      y=l.getElementsByTagName(r)[0]; y.parentNode.insertBefore(t,y);
+    })(window, document, 'clarity', 'script', 'zep40b1nwe');
+  }
+  var choice=null;
+  try{ choice=localStorage.getItem(KEY); }catch(e){}
+  if(choice==='accepted'){ loadAnalytics(); return; }
+  if(choice==='declined'){ return; }
+  var b=document.getElementById('cookie-banner'); if(!b) return;
+  b.hidden=false;
+  document.getElementById('cookie-accept').addEventListener('click', function(){
+    try{ localStorage.setItem(KEY,'accepted'); }catch(e){}
+    b.hidden=true; loadAnalytics();
+  });
+  document.getElementById('cookie-decline').addEventListener('click', function(){
+    try{ localStorage.setItem(KEY,'declined'); }catch(e){}
+    b.hidden=true;
+  });
+})();
 </script>
-<script type="text/javascript">
-    (function(c,l,a,r,i,t,y){
-        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
-        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
-        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
-    })(window, document, "clarity", "script", "zep40b1nwe");
-</script>
+</body> (2026-12-11). -->
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Գովազդ — LA Armenian News</title>
