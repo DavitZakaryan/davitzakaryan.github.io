@@ -1,5 +1,5 @@
 <!doctype html>
-<!-- Sitvio Version 9 — 2026-12-11 (prepared, NOT deployed): legal checklist fixes — cookie-consent banner gating GA/Clarity, consent checkbox + Privacy link at the contact form, Terms link in footer (terms.html prepared). Deploy only on the owner's word, replacing index.html. -->
+<!-- Sitvio Version 10 — 2026-12-13: AI-SEO build — new local pages /website-design-glendale/, /website-design-los-angeles/, cost guide /website-cost-glendale/; FAQ expanded to 9 questions + FAQPage schema; LocalBusiness added to business schema; sitemap expanded. Studio cycle: executor self-check → Karen (QA) → Vardan (audit). -->
 <html lang="en">
 <head>
 <!-- Analytics (Google Analytics + Microsoft Clarity) loads ONLY after the visitor accepts cookies in the consent banner at the end of <body>. -->
@@ -28,52 +28,132 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "ProfessionalService",
-  "@id": "https://sitvio.com/#business",
-  "name": "Sitvio",
-  "url": "https://sitvio.com/",
-  "description": "Websites that bring you customers: fast, mobile-first web design for Glendale & LA businesses — from $390, landing page in 3 days. davit@sitvio.com",
-  "email": "davit@sitvio.com",
-  "priceRange": "$390 - $790",
-  "address": {
-    "@type": "PostalAddress",
-    "addressLocality": "Glendale",
-    "addressRegion": "CA",
-    "addressCountry": "US"
-  },
-  "areaServed": [
-    "Glendale",
-    "Los Angeles",
-    "Worldwide"
-  ],
-  "founder": {
-    "@type": "Person",
-    "name": "Davit Zakaryan"
-  },
-  "hasOfferCatalog": {
-    "@type": "OfferCatalog",
-    "name": "Website packages",
-    "itemListElement": [
-      {
-        "@type": "Offer",
-        "name": "Landing page",
-        "price": "390",
-        "priceCurrency": "USD"
+  "@graph": [
+    {
+      "@type": [
+        "ProfessionalService",
+        "LocalBusiness"
+      ],
+      "@id": "https://sitvio.com/#business",
+      "name": "Sitvio",
+      "url": "https://sitvio.com/",
+      "description": "Websites that bring you customers: fast, mobile-first web design for Glendale & LA businesses — from $390, landing page in 3 days. davit@sitvio.com",
+      "email": "davit@sitvio.com",
+      "priceRange": "$390 - $790",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Glendale",
+        "addressRegion": "CA",
+        "addressCountry": "US"
       },
-      {
-        "@type": "Offer",
-        "name": "Business website",
-        "price": "790",
-        "priceCurrency": "USD"
+      "areaServed": ["Glendale", "Los Angeles", "Worldwide"],
+      "founder": {
+        "@type": "Person",
+        "name": "Davit Zakaryan"
       },
-      {
-        "@type": "Offer",
-        "name": "Website redesign",
-        "price": "490",
-        "priceCurrency": "USD"
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Website packages",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "name": "Landing page",
+            "price": "390",
+            "priceCurrency": "USD"
+          },
+          {
+            "@type": "Offer",
+            "name": "Business website",
+            "price": "790",
+            "priceCurrency": "USD"
+          },
+          {
+            "@type": "Offer",
+            "name": "Website redesign",
+            "price": "490",
+            "priceCurrency": "USD"
+          }
+        ]
       }
-    ]
-  }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How long does a website take?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A landing page is ready in 3 days, a business website in 5 days, and an online store in 7 days. Need it faster? Rush delivery — ahead of the standard timeline — may be available for an added 25%."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can the site be multilingual?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Projects can be built in English, Russian, Armenian, or a combination of all three. The layout and navigation are planned around the language mix from the start."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who owns the finished website?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You do. The domain, hosting account and source files belong to you, so you are free to keep working with Sitvio or move the site later."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you work outside Glendale?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Service is available across the Los Angeles area and can also be delivered remotely when an in-person meeting is not needed."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does a website cost in Glendale?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A landing page is $390, a business website is $790, and a redesign starts at $490 — fixed before we start. Our website cost guide compares these with typical freelancer and agency ranges."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is included in the price?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Every package includes a responsive, mobile-first build, domain and hosting setup, launch support, search essentials — titles, descriptions and local structured data — and two revision rounds. No separate setup fees."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What happens after the site launches?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You can run the site yourself — you own the domain, hosting account and files. Or choose optional support: Basic Care at $50/month or the Growth Plan at $100/month. There is no lock-in either way."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do we start, and how is payment handled?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Email or use the form below with your business type and goal. You get a recommendation and a fixed price before any work starts; payment is made through a secure payment link, agreed in writing before launch."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you work with Armenian- and Russian-speaking clients?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Projects can be run in English, Russian or Armenian, and the website itself can be built in any combination of the three — planned into the layout from the start."
+          }
+        }
+      ]
+    }
+  ]
 }
 </script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -199,7 +279,16 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline:3px solid
 .choice { min-height:44px; display:inline-flex; align-items:center; }
 .service:hover { border-color:var(--ink); }
 @media (max-width:680px){ section[id], footer[id] { scroll-margin-top: 76px; } }
-</style>
+
+    /* Version 10: local page link cards */
+    .local-links { display:grid; grid-template-columns:repeat(3,1fr); gap:20px; }
+    .local-link { display:block; border:1px solid var(--line-ink); border-radius:16px; background:#fff; padding:26px; text-decoration:none; transition:border-color .18s ease; }
+    .local-link:hover { border-color:var(--ink); }
+    .local-link .mono { font-size:11px; color:var(--muted-light); text-transform:uppercase; letter-spacing:.09em; }
+    .local-link strong { display:block; margin:12px 0 6px; font-family:"Space Grotesk",Inter,sans-serif; font-size:21px; letter-spacing:-.02em; }
+    .local-link span { color:var(--muted-light); font-size:14px; }
+    @media (max-width:900px){ .local-links{grid-template-columns:1fr} }
+  </style>
 </head>
 <body>
   <header class="topbar"><div class="wrap topbar-in">
@@ -231,7 +320,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline:3px solid
     </div></div></section>
     <section class="section" id="pricing"><div class="wrap pricing-layout"><div class="price-intro"><p class="kicker">03 / PRICING</p><h2>More calls and quote requests — at a price you know before we start.</h2><p>Pick the size that fits your business today. Every price includes a responsive build, search essentials, launch support, and two revision rounds — everything a visitor needs to call, message, or request a quote.</p><a class="button alt" href="#quote">Calculate a project</a></div><div><div class="price-stack">
       <div class="price-row"><div><h3>Landing page</h3><p>One page that presents your offer clearly and turns visitors into calls and quote requests. Domain, hosting and launch included.</p></div><span class="price">$390</span></div>
-      <div class="price-row featured"><div><h3>Business website <span class="pick-badge">Most chosen</span></h3><p>Three to five pages that cover every service you offer, so customers find the right one and get in touch. Complete service structure included.</p></div><span class="price">$790</span></div>
+      <div class="price-row featured"><div><h3>Business website</h3><p>Three to five pages that cover every service you offer, so customers find the right one and get in touch. Complete service structure included.</p></div><span class="price">$790</span></div>
       <div class="price-row"><div><h3>Website redesign</h3><p>Give an outdated site a fresh look that works on every phone: new visual direction, mobile improvements and speed work.</p></div><span class="price">from $490</span></div>
     </div></div></div></section>
     <section class="section" id="quote"><div class="wrap"><div class="section-head"><p class="kicker">04 / QUICK ESTIMATE</p><h2>Find out what it costs to get found — and chosen.</h2></div><div class="quote-shell">
@@ -254,10 +343,20 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline:3px solid
       <details><summary>Can the site be multilingual?</summary><p>Yes. Projects can be built in English, Russian, Armenian, or a combination of all three. The layout and navigation are planned around the language mix from the start.</p></details>
       <details><summary>Who owns the finished website?</summary><p>You do. The domain, hosting account and source files belong to you, so you are free to keep working with Sitvio or move the site later.</p></details>
       <details><summary>Do you work outside Glendale?</summary><p>Yes. Service is available across the Los Angeles area and can also be delivered remotely when an in-person meeting is not needed.</p></details>
+      <details><summary>How much does a website cost in Glendale?</summary><p>A landing page is $390, a business website is $790, and a redesign starts at $490 — fixed before we start. Our <a href="/website-cost-glendale/">website cost guide</a> compares these with typical freelancer and agency ranges.</p></details>
+      <details><summary>What is included in the price?</summary><p>Every package includes a responsive, mobile-first build, domain and hosting setup, launch support, search essentials — titles, descriptions and local structured data — and two revision rounds. No separate setup fees.</p></details>
+      <details><summary>What happens after the site launches?</summary><p>You can run the site yourself — you own the domain, hosting account and files. Or choose optional support: Basic Care at $50/month or the Growth Plan at $100/month. There is no lock-in either way.</p></details>
+      <details><summary>How do we start, and how is payment handled?</summary><p>Email or use the form below with your business type and goal. You get a recommendation and a fixed price before any work starts; payment is made through a secure payment link, agreed in writing before launch.</p></details>
+      <details><summary>Do you work with Armenian- and Russian-speaking clients?</summary><p>Yes. Projects can be run in English, Russian or Armenian, and the website itself can be built in any combination of the three — planned into the layout from the start.</p></details>
+    </div></div></section>
+    <section class="section"><div class="wrap"><div class="section-head"><p class="kicker">07 / LOCAL PAGES</p><h2>Web design for Glendale &amp; Los Angeles businesses.</h2></div><div class="local-links">
+      <a class="local-link" href="/website-design-glendale/"><span class="mono">Glendale, CA</span><strong>Web design in Glendale</strong><span>Packages, process and local FAQ for Glendale businesses — from $390.</span></a>
+      <a class="local-link" href="/website-design-los-angeles/"><span class="mono">Los Angeles, CA</span><strong>Web design in Los Angeles</strong><span>The same fixed prices across greater LA, with a fully remote process.</span></a>
+      <a class="local-link" href="/website-cost-glendale/"><span class="mono">Cost guide · 2026</span><strong>How much does a website cost?</strong><span>DIY, freelancer, agency and Sitvio prices compared in one honest table.</span></a>
     </div></div></section>
     <section class="contact" id="contact"><div class="wrap contact-grid"><div><p class="kicker">READY WHEN YOU ARE</p><h2>Tell Sitvio what your business needs next.</h2><p>Email or use the form with your business type, current website, and goal. You’ll get a direct recommendation for winning more calls and quote requests — and a clear price, before any work starts.</p><p class="founder-line">Sitvio is run by Davit Zakaryan, a web developer in Glendale, CA.</p></div><div class="contact-actions"><a class="button alt" href="mailto:davit@sitvio.com">davit@sitvio.com</a></div><form class="contact-form" action="https://formsubmit.co/davit@sitvio.com" method="POST"><input type="hidden" name="_subject" value="New message from sitvio.com"><input type="hidden" name="_template" value="table"><input type="hidden" name="_captcha" value="true"><label>Name<input type="text" name="name" required autocomplete="name" placeholder="Your name"></label><label>Email<input type="email" name="email" required autocomplete="email" placeholder="you@example.com"></label><label class="full">Message<textarea name="message" rows="5" required placeholder="Business type, current website, and your goal"></textarea></label><label class="consent-check" style="display:flex;gap:10px;align-items:flex-start;font-size:.85rem;line-height:1.45"><input type="checkbox" name="privacy_consent" required style="margin-top:3px"><span>I agree that Sitvio may process my name, email and message to reply to my enquiry, as described in the <a href="privacy.html">Privacy Policy</a>.</span></label><button class="button accent" type="submit">Send</button></form></div></section>
   </main>
-  <footer><div class="wrap footer-grid"><a class="wordmark" href="#top">sitvi<span class="o-mark" aria-hidden="true"></span><span class="dot-mark">.</span></a><span>© 2026 Sitvio</span><span><a href="mailto:davit@sitvio.com">davit@sitvio.com</a></span><span><a href="https://www.instagram.com/davit.zakaryan_/" target="_blank" rel="noopener noreferrer">Instagram · @davit.zakaryan_</a></span><span><a href="https://www.fiverr.com/jardix/create-a-landing-page-or-business-website-that-brings-you-customers" target="_blank" rel="noopener noreferrer">Also on Fiverr</a></span><span><a href="privacy.html">Privacy</a></span><span><a href="terms.html">Terms</a></span><span class="footer-meta">Glendale, CA · Images via Unsplash · Paving photo: Sammya Nig Ltd / Wikimedia Commons, CC BY-SA 4.0</span></div></footer>
+  <footer><div class="wrap footer-grid"><a class="wordmark" href="#top">sitvi<span class="o-mark" aria-hidden="true"></span><span class="dot-mark">.</span></a><span>© 2026 Sitvio</span><span><a href="mailto:davit@sitvio.com">davit@sitvio.com</a></span><span><a href="https://www.instagram.com/davit.zakaryan_/" target="_blank" rel="noopener noreferrer">Instagram · @davit.zakaryan_</a></span><span><a href="https://www.fiverr.com/jardix/create-a-landing-page-or-business-website-that-brings-you-customers" target="_blank" rel="noopener noreferrer">Also on Fiverr</a></span><span><a href="/website-design-glendale/">Web design in Glendale</a></span><span><a href="/website-design-los-angeles/">Web design in Los Angeles</a></span><span><a href="/website-cost-glendale/">Website cost guide</a></span><span><a href="privacy.html">Privacy</a></span><span><a href="terms.html">Terms</a></span><span class="footer-meta">Glendale, CA · Images via Unsplash · Paving photo: Sammya Nig Ltd / Wikimedia Commons, CC BY-SA 4.0</span></div></footer>
   <script>
     (function(){
       document.querySelectorAll('.choices').forEach(function(group){group.addEventListener('click',function(event){var button=event.target.closest('.choice');if(!button)return;if(group.dataset.mode==='single'){group.querySelectorAll('.choice').forEach(function(item){item.classList.remove('active')});button.classList.add('active')}else{button.classList.toggle('active')}updateQuote()})});
