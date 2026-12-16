@@ -56,7 +56,6 @@
   document.querySelectorAll('button').forEach(function (b) {
     b.addEventListener('click', function () {
       tg.sendData(b.getAttribute('data-cmd'));
-      tg.close();
     });
   });
 </script>
